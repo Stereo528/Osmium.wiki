@@ -1,0 +1,16 @@
+- Ban
+  - Ban a member from a server.
+- Kick
+  - Kick a member from a server.
+- Mute
+  - Give someone a "Muted" role, which causes them to magically stop talking.
+- Purge
+  - Bulk Delete Messages, max 100 messages and no older than 2 weeks old (Discord Limitation).
+- Rename
+  - Rename a channel, useful for lazy people
+- Stop
+  - Only to be used when things go wrong, and is locked to Bot Owner Only.
+- DM
+  - Dm a member of a server, useful for verbal warns. if the user has the bot blocked or has DMs off this command is useless.
+- Warn
+  - Gives a member a role that Admins can do what they want with, ie restricting perms to talk in certain channels.
