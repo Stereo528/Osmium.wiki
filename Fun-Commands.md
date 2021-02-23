@@ -1,0 +1,8 @@
+- Cookie
+  - Give someone a cookie
+- Flip
+  - Flip a coin, useful for settling debates.
+- Roll
+  - Roll any amount of dice with any amount of sides, and even add a number to add at the end.
+- Dingus
+  - Call someone, or something, a dingus. not sure why I made this command...
