@@ -1,0 +1,1 @@
+OsmiumPy is a well-rounded Discord Bot, find out more about its commands here:
