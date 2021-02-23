@@ -1,0 +1,16 @@
+- About
+  - Gives info about the bot.
+- Help
+  - Shows all commands or a specific command
+- Profile
+  - Shows Info about the Member who runs the command, or someone they ping.
+- Ping
+  - API Latency
+- Time
+  - Show the time in different timezones across the world.
+- Eval
+  - Locked to Bot Owner only, Used to run python code through the bot.
+- ServerInfo
+  - Shows info about the server the command is sent in
+- ModMail
+  - Locked to DM Only, Sends an embed to a channel with the name "mod-mail" or "modmail"
